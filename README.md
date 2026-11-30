@@ -62,20 +62,6 @@ cloudflared tunnel --url http://localhost:3000
 It prints a `https://<random-words>.trycloudflare.com` address. Share that, or create a room and
 use **Copy invite link**, which copies the public address.
 
-**ngrok** needs a free account and auth token:
-
-```bash
-ngrok http 3000
-```
-
-Share the `https://….ngrok-free.app` address it shows. On the free plan, visitors see a one-time
-ngrok warning page and click **Visit Site** to continue.
-
-**Tailscale Funnel** is another option if you already use Tailscale: `tailscale funnel 3000`.
-
-Tunnels are best for game nights. The address usually changes every time you restart the tunnel,
-and the game stops when your computer sleeps.
-
 ### Option 2: Host it online (always available)
 
 Deploy the repository to any host that runs a long-lived Node.js process with WebSockets, such
